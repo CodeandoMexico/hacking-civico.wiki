@@ -68,7 +68,7 @@ Se enseñan conocimientos más especializados de extracción de datos, análisis
 ### 7. Scrapeando datos cívicos
 Extraer datos de documentos, como páginas web y archivos PDF, y hacerlos utilizables para su procesamiento.
 
-`📅 30 de agosto`
+`📅 7 de septiembre`
 
 - [Videos]()
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Scrapeando-datos-ci%CC%81vicos)
@@ -77,7 +77,7 @@ Extraer datos de documentos, como páginas web y archivos PDF, y hacerlos utiliz
 ### 8. APIs cívicas​: Creación y consumo
 Aprende cómo construir y usar API cívicas en tus proyectos.
 
-`📅 30 de agosto`
+`📅 14 de septiembre`
 
 - [Videos]()
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/APIs-ci%CC%81vicas%E2%80%8B:-Creacio%CC%81n-y-consumo)
@@ -86,7 +86,7 @@ Aprende cómo construir y usar API cívicas en tus proyectos.
 ### 9.​ Mapas​: Trabajando con datos georreferenciados
 Creación de mapas interactivos y visualizaciones para publicarlos en la web.
 
-`📅 30 de agosto`
+`📅 21 de septiembre`
 
 - [Videos]()
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Mapas%E2%80%8B:-Trabajando-con-datos-georreferenciados)
