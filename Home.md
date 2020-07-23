@@ -19,7 +19,7 @@ Presenta las bases y conceptos básicos para todos los participantes incluyendo 
 - [Material complementario]()
 
 ## Ruta Coder ⌨️
-Se enseñan las herramientas y conocimientos técnicos necesarios para el manejo, análisis y presentación de los datos. Aquí se hace una división del público objetivo, los ciudadanos aprenden a usar programación con un enfoque hacia la manipulación de datos.
+Se enseñan las herramientas y conocimientos técnicos necesarios para el manejo, análisis y presentación de los datos.
 
 ### ​3. Python 101​: Introducción al código
 `📅 10 de agosto`
@@ -49,7 +49,7 @@ Se enseñan las herramientas y conocimientos técnicos necesarios para el manejo
 - [Material complementario]()
 
 ## Ruta Hacker 👾
-Se enseñan conocimientos más especializados de extracción de datos, análisis y visualizaciones interactivas en la web. La ruta hacker se imparte de igual forma a funcionarios y funcionarias públicas y público en general.
+Se enseñan conocimientos más especializados de extracción de datos, análisis y visualizaciones interactivas en la web.
 
 ### 7. Scrapeando datos cívicos
 `📅 30 de agosto`
