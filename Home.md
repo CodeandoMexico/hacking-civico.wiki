@@ -8,14 +8,14 @@ Conocer qué son los datos abiertos y la tecnología cívica.
 `📅 28 de julio`
 
 - [Videos]()
-- [Apuntes]()
+- [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Introducci%C3%B3n:-Hacking-C%C3%ADvico---Open-Data-101)
 - [Material complementario]()
 
 ### 2. GitHub​: Construyendo ciudadanía un commit a la vez
 `📅 4 de agosto`
 
 - [Videos]()
-- [Apuntes]()
+- [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/GitHub%E2%80%8B:-Construyendo-ciudadani%CC%81a-un-commit-a-la-vez)
 - [Material complementario]()
 
 ## Ruta Coder ⌨️
@@ -25,28 +25,27 @@ Aprender a manipular, analizar y visualizar datos abiertos.
 `📅 10 de agosto`
 
 - [Videos]()
-- [Apuntes]()
+- [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Python-101%E2%80%8B:-Introduccio%CC%81n-al-co%CC%81digo)
 - [Material complementario]()
 
 ### 4. Exploración​: Manipulación y limpieza de datos
 `📅 17 de agosto`
 
 - [Videos]()
-- [Apuntes]()
+- [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Exploracio%CC%81n%E2%80%8B:-Manipulacio%CC%81n-y-limpieza-de-datos)
 - [Material complementario]()
 
 ### 5. Visualización​: Resumir y comprender los datos
 `📅 24 de agosto`
 
 - [Videos]()
-- [Apuntes]()
+- [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Visualizacio%CC%81n%E2%80%8B:-Resumir-y-comprender-los-datos)
 - [Material complementario]()
 
 ### 6. Proyecto: Sesión de definición
 `📅 30 de agosto`
 
-- [Videos]()
-- [Apuntes]()
+- [Video]()
 - [Material complementario]()
 
 ## Ruta Hacker 👾
@@ -56,7 +55,7 @@ Poner en uso las habilidades y desarrollar los primeros hacks cívicos.
 `📅 30 de agosto`
 
 - [Videos]()
-- [Apuntes]()
+- [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Scrapeando-datos-ci%CC%81vicos)
 - [Material complementario]()
 
 ### 8. APIs cívicas​: Creación y consumo
@@ -64,14 +63,14 @@ Poner en uso las habilidades y desarrollar los primeros hacks cívicos.
 `📅 30 de agosto`
 
 - [Videos]()
-- [Apuntes]()
+- [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/APIs-ci%CC%81vicas%E2%80%8B:-Creacio%CC%81n-y-consumo)
 - [Material complementario]()
 
 ### 9.​ Mapas​: Trabajando con datos georreferenciados
 `📅 30 de agosto`
 
 - [Videos]()
-- [Apuntes]()
+- [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Mapas%E2%80%8B:-Trabajando-con-datos-georreferenciados)
 - [Material complementario]()
 
 ## Proyecto 📚
@@ -79,6 +78,6 @@ Encontrar un proyecto para contribuir al bien común.
 
 `📅 28 de septiembre`
 
-- [Instrucciones]()
+- [Instrucciones](https://github.com/CodeandoMexico/hacking-civico/wiki/Proyecto)
 - [Equipos]()
 - [Material complementario]()
