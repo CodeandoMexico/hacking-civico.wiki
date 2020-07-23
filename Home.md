@@ -1,5 +1,7 @@
 # Hacking Cívico
-¡Bienvenido al wiki del curso de Datos Abiertos y Hacking Cívico! Este tiene como objetivo habilitar las capacidades de la ciudadanía y los servidores públicos en el uso y generación de datos abiertos para el bien común.
+¡Bienvenido al wiki del curso de Datos Abiertos y Hacking Cívico! 
+
+Este tiene como objetivo habilitar las capacidades de la ciudadanía y los servidores públicos en el uso y generación de datos abiertos para el bien común.
 
 ## Ruta Cívica ⚡️
 Presenta las bases y conceptos básicos para todos los participantes incluyendo la dinámica y plataformas en las que se va a trabajar.
