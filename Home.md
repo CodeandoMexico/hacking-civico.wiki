@@ -7,6 +7,7 @@ Este tiene como objetivo habilitar las capacidades de la ciudadanía y los serv
 Presenta las bases y conceptos básicos para todos los participantes incluyendo la dinámica y plataformas en las que se va a trabajar.
 
 ### 1. Introducción: Hacking Cívico + Open Data 101
+Introducción a qué son los datos abiertos, la tecnología cívica y otros conceptos básicos. 
 `📅 28 de julio`
 
 - [Videos]()
@@ -14,6 +15,7 @@ Presenta las bases y conceptos básicos para todos los participantes incluyendo 
 - [Material complementario]()
 
 ### 2. GitHub​: Construyendo ciudadanía un commit a la vez
+Cómo colaborar en proyectos abiertos para descubrir, compartir y construir una solución.
 `📅 4 de agosto`
 
 - [Videos]()
@@ -24,6 +26,7 @@ Presenta las bases y conceptos básicos para todos los participantes incluyendo 
 Se enseñan las herramientas y conocimientos técnicos necesarios para el manejo, análisis y presentación de los datos.
 
 ### ​3. Python 101​: Introducción al código
+Conceptos básicos de programación: tipos de datos, estructuras, condicionales y ciclos.  
 `📅 10 de agosto`
 
 - [Videos]()
@@ -31,6 +34,7 @@ Se enseñan las herramientas y conocimientos técnicos necesarios para el manejo
 - [Material complementario]()
 
 ### 4. Exploración​: Manipulación y limpieza de datos
+Técnicas esenciales para explorar, limpiar y analizar datos usando Python. 
 `📅 17 de agosto`
 
 - [Videos]()
@@ -38,6 +42,7 @@ Se enseñan las herramientas y conocimientos técnicos necesarios para el manejo
 - [Material complementario]()
 
 ### 5. Visualización​: Resumir y comprender los datos
+Fundamentos de la visualización de datos aplicando conceptos de narrativa y diseño para contar una historia usando Python.
 `📅 24 de agosto`
 
 - [Videos]()
@@ -45,6 +50,7 @@ Se enseñan las herramientas y conocimientos técnicos necesarios para el manejo
 - [Material complementario]()
 
 ### 6. Proyecto: Sesión de definición
+Establecer las bases para colaborar en proyecto en equipo.
 `📅 30 de agosto`
 
 - [Video]()
@@ -54,6 +60,7 @@ Se enseñan las herramientas y conocimientos técnicos necesarios para el manejo
 Se enseñan conocimientos más especializados de extracción de datos, análisis y visualizaciones interactivas en la web.
 
 ### 7. Scrapeando datos cívicos
+Extraer datos de documentos, como páginas web y archivos PDF, y hacerlos utilizables para su procesamiento.
 `📅 30 de agosto`
 
 - [Videos]()
@@ -61,7 +68,7 @@ Se enseñan conocimientos más especializados de extracción de datos, análisis
 - [Material complementario]()
 
 ### 8. APIs cívicas​: Creación y consumo
-
+Aprende cómo construir y usar API cívicas en tus proyectos.
 `📅 30 de agosto`
 
 - [Videos]()
@@ -69,6 +76,7 @@ Se enseñan conocimientos más especializados de extracción de datos, análisis
 - [Material complementario]()
 
 ### 9.​ Mapas​: Trabajando con datos georreferenciados
+Creación de mapas interactivos y visualizaciones para publicarlos en la web.
 `📅 30 de agosto`
 
 - [Videos]()
