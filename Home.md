@@ -2,7 +2,7 @@
 ¡Bienvenido al wiki del curso de Datos Abiertos y Hacking Cívico! Este tiene como objetivo habilitar las capacidades de la ciudadanía y los servidores públicos en el uso y generación de datos abiertos para el bien común.
 
 ## Ruta Cívica ⚡️
-Conocer qué son los datos abiertos y la tecnología cívica.
+Presenta las bases y conceptos básicos para todos los participantes incluyendo la dinámica y plataformas en las que se va a trabajar.
 
 ### 1. Introducción: Hacking Cívico + Open Data 101
 `📅 28 de julio`
@@ -19,7 +19,7 @@ Conocer qué son los datos abiertos y la tecnología cívica.
 - [Material complementario]()
 
 ## Ruta Coder ⌨️
-Aprender a manipular, analizar y visualizar datos abiertos.
+Se enseñan las herramientas y conocimientos técnicos necesarios para el manejo, análisis y presentación de los datos. Aquí se hace una división del público objetivo, los ciudadanos aprenden a usar programación con un enfoque hacia la manipulación de datos.
 
 ### ​3. Python 101​: Introducción al código
 `📅 10 de agosto`
@@ -49,7 +49,7 @@ Aprender a manipular, analizar y visualizar datos abiertos.
 - [Material complementario]()
 
 ## Ruta Hacker 👾
-Poner en uso las habilidades y desarrollar los primeros hacks cívicos.
+Se enseñan conocimientos más especializados de extracción de datos, análisis y visualizaciones interactivas en la web. La ruta hacker se imparte de igual forma a funcionarios y funcionarias públicas y público en general.
 
 ### 7. Scrapeando datos cívicos
 `📅 30 de agosto`
