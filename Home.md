@@ -85,6 +85,7 @@ Aprende cómo construir y usar API cívicas en tus proyectos.
 
 ### 9.​ Mapas​: Trabajando con datos georreferenciados
 Creación de mapas interactivos y visualizaciones para publicarlos en la web.
+
 `📅 30 de agosto`
 
 - [Videos]()
