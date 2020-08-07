@@ -1,1 +1,0 @@
-Introducción: Hacking Cívico   Open Data 101
