@@ -11,8 +11,8 @@ Introducción a qué son los datos abiertos, la tecnología cívica y otros conc
  
 `📅 28 de julio`
 
-- [Videos]()
-- [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Introducci%C3%B3n:-Hacking-C%C3%ADvico---Open-Data-101)
+- [Videos](https://www.youtube.com/playlist?list=PL4tpwihDtZh7rLOyh3i3l4Ly6-ke93bHu)
+- [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/1.-Introducci%C3%B3n:-Hacking-C%C3%ADvico-y-Open-Data-101)
 - [Material complementario]()
 
 ### 2. GitHub​: Construyendo ciudadanía un commit a la vez
