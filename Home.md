@@ -8,8 +8,6 @@ Presenta las bases y conceptos básicos para todos los participantes incluyendo 
 
 ### 1. Introducción: Hacking Cívico + Open Data 101
 Introducción a qué son los datos abiertos, la tecnología cívica y otros conceptos básicos.
- 
-`📅 28 de julio`
 
 - [Videos](https://www.youtube.com/playlist?list=PL4tpwihDtZh7rLOyh3i3l4Ly6-ke93bHu)
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/1.-Introducci%C3%B3n:-Hacking-C%C3%ADvico-y-Open-Data-101)
@@ -18,9 +16,7 @@ Introducción a qué son los datos abiertos, la tecnología cívica y otros conc
 ### 2. GitHub​: Construyendo ciudadanía un commit a la vez
 Cómo colaborar en proyectos abiertos para descubrir, compartir y construir una solución.
 
-`📅 4 de agosto`
-
-- [Videos]()
+- [Videos](https://www.youtube.com/playlist?list=PL4tpwihDtZh7iNsTK6ExURTju-az61hFg)
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/GitHub%E2%80%8B:-Construyendo-ciudadani%CC%81a-un-commit-a-la-vez)
 - [Material complementario]()
 
@@ -29,35 +25,27 @@ Se enseñan las herramientas y conocimientos técnicos necesarios para el manejo
 
 ### ​3. Python 101​: Introducción al código
 Conceptos básicos de programación: tipos de datos, estructuras, condicionales y ciclos.
-  
-`📅 10 de agosto`
 
-- [Videos]()
+- [Videos](https://www.youtube.com/playlist?list=PL4tpwihDtZh45YrNdG7dnYPrk-njaOGSp)
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Python-101%E2%80%8B:-Introduccio%CC%81n-al-co%CC%81digo)
 - [Material complementario]()
 
 ### 4. Exploración​: Manipulación y limpieza de datos
 Técnicas esenciales para explorar, limpiar y analizar datos usando Python. 
 
-`📅 17 de agosto`
-
-- [Videos]()
+- [Videos](https://www.youtube.com/playlist?list=PL4tpwihDtZh6LW7FR0xzy5scDFCNtS-UD)
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Exploracio%CC%81n%E2%80%8B:-Manipulacio%CC%81n-y-limpieza-de-datos)
-- [Material complementario]()
+- [Material complementario](https://github.com/CodeandoMexico/hacking-civico/tree/master/notebooks)
 
 ### 5. Visualización​: Resumir y comprender los datos
 Fundamentos de la visualización de datos aplicando conceptos de narrativa y diseño para contar una historia usando Python.
 
-`📅 24 de agosto`
-
-- [Videos]()
+- [Videos](https://www.youtube.com/playlist?list=PL4tpwihDtZh7cN2EPT6GRMQJEKVsDKrgH)
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Visualizacio%CC%81n%E2%80%8B:-Resumir-y-comprender-los-datos)
-- [Material complementario]()
+- [Material complementario](https://github.com/CodeandoMexico/hacking-civico/tree/master/notebooks)
 
 ### 6. Proyecto: Sesión de definición
 Establecer las bases para colaborar en proyecto en equipo.
-
-`📅 30 de agosto`
 
 - [Video]()
 - [Material complementario]()
@@ -68,16 +56,12 @@ Se enseñan conocimientos más especializados de extracción de datos, análisis
 ### 7. Scrapeando datos cívicos
 Extraer datos de documentos, como páginas web y archivos PDF, y hacerlos utilizables para su procesamiento.
 
-`📅 7 de septiembre`
-
 - [Videos]()
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Scrapeando-datos-ci%CC%81vicos)
 - [Material complementario]()
 
 ### 8. APIs cívicas​: Creación y consumo
 Aprende cómo construir y usar API cívicas en tus proyectos.
-
-`📅 14 de septiembre`
 
 - [Videos]()
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/APIs-ci%CC%81vicas%E2%80%8B:-Creacio%CC%81n-y-consumo)
@@ -86,16 +70,12 @@ Aprende cómo construir y usar API cívicas en tus proyectos.
 ### 9.​ Mapas​: Trabajando con datos georreferenciados
 Creación de mapas interactivos y visualizaciones para publicarlos en la web.
 
-`📅 21 de septiembre`
-
 - [Videos]()
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Mapas%E2%80%8B:-Trabajando-con-datos-georreferenciados)
 - [Material complementario]()
 
 ## Proyecto 📚
 Encontrar un proyecto para contribuir al bien común.
-
-`📅 28 de septiembre`
 
 - [Instrucciones](https://github.com/CodeandoMexico/hacking-civico/wiki/Proyecto)
 - [Equipos]()
