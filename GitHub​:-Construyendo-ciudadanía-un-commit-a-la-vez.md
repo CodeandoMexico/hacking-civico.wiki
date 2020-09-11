@@ -1,1 +1,0 @@
-GitHub​: Construyendo ciudadanía un commit a la vez
