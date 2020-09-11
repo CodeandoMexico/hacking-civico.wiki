@@ -49,33 +49,27 @@ Fundamentos de la visualización de datos aplicando conceptos de narrativa y dis
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Visualizacio%CC%81n%E2%80%8B:-Resumir-y-comprender-los-datos)
 - [Material complementario](https://github.com/CodeandoMexico/hacking-civico/tree/master/notebooks)
 
-### 7. Proyecto: Sesión de definición
-Establecer las bases para colaborar en proyecto en equipo.
-
-- [Video]()
-- [Material complementario]()
-
 ## Ruta Hacker 👾
 Se enseñan conocimientos más especializados de extracción de datos, análisis y visualizaciones interactivas en la web.
 
-### 8. Scrapeando datos cívicos
+### 7. Scrapeando datos cívicos
 Extraer datos de documentos, como páginas web y archivos PDF, y hacerlos utilizables para su procesamiento.
 
-- [Videos]()
+- Videos - Disponibles próximamente
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Scrapeando-datos-ci%CC%81vicos)
 - [Material complementario]()
 
-### 9. APIs cívicas​: Creación y consumo
+### 8. APIs cívicas​: Creación y consumo
 Aprende cómo construir y usar API cívicas en tus proyectos.
 
-- [Videos]()
+- Videos - Disponibles próximamente
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/APIs-ci%CC%81vicas%E2%80%8B:-Creacio%CC%81n-y-consumo)
 - [Material complementario]()
 
-### 10.​ Mapas​: Trabajando con datos georreferenciados
+### 9.​ Mapas​: Trabajando con datos georreferenciados
 Creación de mapas interactivos y visualizaciones para publicarlos en la web.
 
-- [Videos]()
+- Videos - Disponibles próximamente
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Mapas%E2%80%8B:-Trabajando-con-datos-georreferenciados)
 - [Material complementario]()
 
