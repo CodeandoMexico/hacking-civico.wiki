@@ -23,28 +23,33 @@ Cómo colaborar en proyectos abiertos para descubrir, compartir y construir una 
 ## Ruta Coder ⌨️
 Se enseñan las herramientas y conocimientos técnicos necesarios para el manejo, análisis y presentación de los datos.
 
-### ​3. Python 101​: Introducción al código
+### ​3. Fundamentos de datos
+Entendiendo los datos.
+
+- [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/3.-Fundamentos-de-datos)
+
+### ​4. Python 101​: Introducción al código
 Conceptos básicos de programación: tipos de datos, estructuras, condicionales y ciclos.
 
 - [Videos](https://www.youtube.com/playlist?list=PL4tpwihDtZh45YrNdG7dnYPrk-njaOGSp)
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Python-101%E2%80%8B:-Introduccio%CC%81n-al-co%CC%81digo)
 - [Material complementario]()
 
-### 4. Exploración​: Manipulación y limpieza de datos
+### 5. Exploración​: Manipulación y limpieza de datos
 Técnicas esenciales para explorar, limpiar y analizar datos usando Python. 
 
 - [Videos](https://www.youtube.com/playlist?list=PL4tpwihDtZh6LW7FR0xzy5scDFCNtS-UD)
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Exploracio%CC%81n%E2%80%8B:-Manipulacio%CC%81n-y-limpieza-de-datos)
 - [Material complementario](https://github.com/CodeandoMexico/hacking-civico/tree/master/notebooks)
 
-### 5. Visualización​: Resumir y comprender los datos
+### 6. Visualización​: Resumir y comprender los datos
 Fundamentos de la visualización de datos aplicando conceptos de narrativa y diseño para contar una historia usando Python.
 
 - [Videos](https://www.youtube.com/playlist?list=PL4tpwihDtZh7cN2EPT6GRMQJEKVsDKrgH)
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Visualizacio%CC%81n%E2%80%8B:-Resumir-y-comprender-los-datos)
 - [Material complementario](https://github.com/CodeandoMexico/hacking-civico/tree/master/notebooks)
 
-### 6. Proyecto: Sesión de definición
+### 7. Proyecto: Sesión de definición
 Establecer las bases para colaborar en proyecto en equipo.
 
 - [Video]()
@@ -53,21 +58,21 @@ Establecer las bases para colaborar en proyecto en equipo.
 ## Ruta Hacker 👾
 Se enseñan conocimientos más especializados de extracción de datos, análisis y visualizaciones interactivas en la web.
 
-### 7. Scrapeando datos cívicos
+### 8. Scrapeando datos cívicos
 Extraer datos de documentos, como páginas web y archivos PDF, y hacerlos utilizables para su procesamiento.
 
 - [Videos]()
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Scrapeando-datos-ci%CC%81vicos)
 - [Material complementario]()
 
-### 8. APIs cívicas​: Creación y consumo
+### 9. APIs cívicas​: Creación y consumo
 Aprende cómo construir y usar API cívicas en tus proyectos.
 
 - [Videos]()
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/APIs-ci%CC%81vicas%E2%80%8B:-Creacio%CC%81n-y-consumo)
 - [Material complementario]()
 
-### 9.​ Mapas​: Trabajando con datos georreferenciados
+### 10.​ Mapas​: Trabajando con datos georreferenciados
 Creación de mapas interactivos y visualizaciones para publicarlos en la web.
 
 - [Videos]()
@@ -77,6 +82,4 @@ Creación de mapas interactivos y visualizaciones para publicarlos en la web.
 ## Proyecto 📚
 Encontrar un proyecto para contribuir al bien común.
 
-- [Instrucciones](https://github.com/CodeandoMexico/hacking-civico/wiki/Proyecto)
-- [Equipos]()
-- [Material complementario]()
+- [Instrucciones](https://github.com/CodeandoMexico/hacking-civico/issues/20)
