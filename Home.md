@@ -11,14 +11,12 @@ Introducción a qué son los datos abiertos, la tecnología cívica y otros conc
 
 - [Videos](https://www.youtube.com/playlist?list=PL4tpwihDtZh7rLOyh3i3l4Ly6-ke93bHu)
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/1.-Introducci%C3%B3n:-Hacking-C%C3%ADvico-y-Open-Data-101)
-- [Material complementario]()
 
 ### 2. GitHub​: Construyendo ciudadanía un commit a la vez
 Cómo colaborar en proyectos abiertos para descubrir, compartir y construir una solución.
 
 - [Videos](https://www.youtube.com/playlist?list=PL4tpwihDtZh7iNsTK6ExURTju-az61hFg)
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/GitHub%E2%80%8B:-Construyendo-ciudadani%CC%81a-un-commit-a-la-vez)
-- [Material complementario]()
 
 ## Ruta Coder ⌨️
 Se enseñan las herramientas y conocimientos técnicos necesarios para el manejo, análisis y presentación de los datos.
@@ -33,7 +31,7 @@ Conceptos básicos de programación: tipos de datos, estructuras, condicionales 
 
 - [Videos](https://www.youtube.com/playlist?list=PL4tpwihDtZh45YrNdG7dnYPrk-njaOGSp)
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Python-101%E2%80%8B:-Introduccio%CC%81n-al-co%CC%81digo)
-- [Material complementario]()
+- [Material complementario](https://github.com/CodeandoMexico/hacking-civico/tree/master/notebooks)
 
 ### 5. Exploración​: Manipulación y limpieza de datos
 Técnicas esenciales para explorar, limpiar y analizar datos usando Python. 
@@ -57,21 +55,21 @@ Extraer datos de documentos, como páginas web y archivos PDF, y hacerlos utiliz
 
 - Videos - Disponibles próximamente
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Scrapeando-datos-ci%CC%81vicos)
-- [Material complementario]()
+- Material complementario - Disponible próximamente
 
 ### 8. APIs cívicas​: Creación y consumo
 Aprende cómo construir y usar API cívicas en tus proyectos.
 
 - Videos - Disponibles próximamente
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/APIs-ci%CC%81vicas%E2%80%8B:-Creacio%CC%81n-y-consumo)
-- [Material complementario]()
+- Material complementario - Disponible próximamente
 
 ### 9.​ Mapas​: Trabajando con datos georreferenciados
 Creación de mapas interactivos y visualizaciones para publicarlos en la web.
 
 - Videos - Disponibles próximamente
 - [Apuntes](https://github.com/CodeandoMexico/hacking-civico/wiki/Mapas%E2%80%8B:-Trabajando-con-datos-georreferenciados)
-- [Material complementario]()
+- Material complementario - Disponibles próximamente
 
 ## Proyecto 📚
 Encontrar un proyecto para contribuir al bien común.
